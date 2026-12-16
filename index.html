@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aditi Housing | Book Your Site Visit</title>
+<meta name="claude:search" content="Modern site visit booking form for Aditi Housing, a plots, homes, villas and construction company in Chennai, Tamil Nadu. Collects visitor details, property preferences, visit date and time, and cab need, then opens WhatsApp with the request.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg" aria-hidden="true"></div>
+<main class="shell">
+  <div class="hero">
+    <img src="Book Your Site Visit.png" alt="A couple stands together while viewing a green planned residential community and wide roads. The man gestures toward the development, while both face the sunny landscape with an optimistic, hopeful tone. Text reads: Your dream land starts with a visit. Book your site visit. Explore your dream land with us. Features include prime locations, approved plots, peaceful environment, and well planned roads.">
+  </div>
+
+  <div class="contact">
+    <div><b>+91 9994620595</b>Contact</div>
+    <div><b> livelylifestyleaditihousing@gmail.com</b>Email</div>
+    <div><b>Chennai, Urapakkam</b>Office</div>
+  </div>
+
+  <div class="card">
+    <div class="steps" aria-hidden="true"><i id="s1"></i><i id="s2"></i><i id="s3"></i></div>
+    <div class="steplabels"><span>Your details</span><span>Visit</span><span>Cab & notes</span></div>
+
+    <form id="f" novalidate>
+      <section class="group">
+        <h2>Customer details</h2>
+        <div class="grid">
+          <div class="field full" data-f>
+            <input id="name" placeholder=" " autocomplete="name"><label for="name">Full name *</label>
+            <div class="err">Please enter the full name.</div>
+          </div>
+          <div class="field" data-f>
+            <input id="phone" type="tel" inputmode="tel" placeholder=" " autocomplete="tel"><label for="phone">WhatsApp / phone *</label>
+            <div class="err">Enter a valid 10-digit mobile number.</div>
+          </div>
+          <div class="field" data-f>
+            <input id="email" type="email" placeholder=" " autocomplete="email"><label for="email">Email address</label>
+          </div>
+        </div>
+      </section>
+
+      <section class="group">
+        <h2>Property preferences</h2>
+        <div class="grid">
+          <div class="field" data-f>
+            <select id="project"><option value="" hidden></option><option>Aditi's Value Garden Ph-1</option><option>Aditi's Garden</option><option>Aditi's Enclave</option><option>Akash Garden</option><option>Aditi's Value Garden Ph-2 Soon</option></select>
+            <label for="project">Interested project *</label>
+            <div class="err">Select a project.</div>
+          </div>
+          <div class="field" data-f>
+            <select id="ptype"><option value="" hidden></option><option>Plot</option><option>Independent House</option><option>Villa</option><option>Apartment</option><option>Commercial</option></select>
+            <label for="ptype">Property type *</label>
+            <div class="err">Select a property type.</div>
+          </div>
+          <div class="field" data-f>
+            <select id="budget"><option value="" hidden></option><option>Below ₹30 Lakhs</option><option>₹30 - 60 Lakhs</option><option>₹60 Lakhs - 1 Crore</option><option>₹1 - 2 Crore</option><option>Above ₹2 Crore</option></select>
+            <label for="budget">Budget range</label>
+          </div>
+          <div class="field" data-f>
+            <select id="purpose"><option value="" hidden></option><option>Self use</option><option>Investment</option><option>Holiday home</option></select>
+            <label for="purpose">Purpose</label>
+          </div>
+        </div>
+      </section>
+
+      <section class="group">
+        <h2>Site visit schedule</h2>
+        <div class="grid">
+          <div class="field" data-f>
+            <input id="date" type="date"><label for="date">Preferred date *</label>
+            <div class="err">Pick a date from today onward.</div>
+          </div>
+          <div class="field" data-f>
+            <select id="time"><option value="" hidden></option><option>09:00 AM - 11:00 AM</option><option>11:00 AM - 01:00 PM</option><option>02:00 PM - 04:00 PM</option><option>04:00 PM - 06:00 PM</option></select>
+            <label for="time">Preferred time *</label>
+            <div class="err">Select a visit time.</div>
+          </div>
+          <div class="field full" data-f>
+            <input id="location" placeholder=" "><label for="location">Preferred site / location</label>
+          </div>
+          <div class="field" data-f>
+            <select id="members"><option value="" hidden></option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select>
+            <label for="members">Number of members</label>
+          </div>
+          <div class="full">
+            <div class="cab">
+              <span>Do you need a cab?<small>We can arrange pickup and drop</small></span>
+              <div class="seg" role="radiogroup" aria-label="Do you need a cab">
+                <input type="radio" name="cab" id="cab-no" value="No" checked><label for="cab-no">No</label>
+                <input type="radio" name="cab" id="cab-yes" value="Yes"><label for="cab-yes">Yes</label>
+                <span class="thumb" aria-hidden="true"></span>
+              </div>
+            </div>
+          </div>
+          <div class="full cabmore" id="cabmore"><div class="grid">
+            <div class="field full" data-f>
+              <input id="pickup" placeholder=" "><label for="pickup">Pickup address *</label>
+              <div class="err">Add a pickup address for the cab.</div>
+            </div>
+            <div class="field" data-f>
+              <input id="ptime" type="time" value="09:30"><label for="ptime">Pickup time</label>
+            </div>
+          </div></div>
+          <div class="field full" data-f>
+            <textarea id="notes" placeholder=" "></textarea><label for="notes">Additional requirements</label>
+          </div>
+        </div>
+      </section>
+
+      <button class="submit" id="submit" type="submit"><span class="label">Submit &amp; continue to WhatsApp</span><span class="spin" aria-hidden="true"></span></button>
+      <p class="note">Your details will be prepared in a WhatsApp message for the Aditi Housing team. Review and send it to complete your enquiry.</p>
+    </form>
+
+    <section class="done" id="done" aria-live="polite">
+      <div class="tick"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M9 21 L17 28 L31 13"/></svg></div>
+      <h3>Enquiry ready</h3>
+      <p>Your enquiry is complete. Here is what happened:</p><ul class="status" id="status"></ul>
+      <div class="actions"><button class="again" id="waAgain" type="button">Open WhatsApp again</button><button class="again" id="again" type="button">Submit another enquiry</button></div>
+    </section>
+  </div>
+
+  <footer>© 2026 Aditi Housing, Building Trust, Creating Tomorrow.</footer>
+</main>
+
+<div class="bottombar" id="bb" aria-live="polite"><div class="bb-row"><span id="bbMsg">Start filling in your details</span><b id="bbPct">0%</b></div><div class="bb-track" role="progressbar" aria-label="Form completion" aria-valuemin="0" aria-valuemax="100"><span id="bbFill"></span></div></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

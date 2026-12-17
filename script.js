@@ -1,6 +1,6 @@
 const CONFIG = {
   companyName: "Aditi Housing",
-  whatsappNumber: "919043213291",   // owner WhatsApp: country code + number, no + or spaces
+  whatsappNumber: "919994620595",   // owner WhatsApp: country code + number, no + or spaces
   ownerEmailEndpoint: ""            // optional: Formspree (or similar) URL to email the owner automatically
 };
 
